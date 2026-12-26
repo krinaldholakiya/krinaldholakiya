@@ -234,8 +234,6 @@
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=krinaldholakiya&theme=tokyonight" alt="Repos per language" />
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=krinaldholakiya&theme=tokyonight" alt="Stats" />
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=krinaldholakiya&theme=tokyo-night&hide_border=true" alt="Activity graph" />
-
 </div>
 
 ## 📦 3D Contribution Chart
