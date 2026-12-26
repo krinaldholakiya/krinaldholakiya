@@ -25,7 +25,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krinal-dholakiya-42920541a/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krinaldholakiya)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krinaldholakiya@gmail.com)
-[![Phone](https://img.shields.io/badge/Call-%2B91%207861093345-25D366?style=for-the-badge)](tel:+917861093345)
 [![Streamlit](https://img.shields.io/badge/Streamlit%20Apps-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://share.streamlit.io/user/krinaldholakiya)
 
 ![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Yes-22C55E?style=for-the-badge)
