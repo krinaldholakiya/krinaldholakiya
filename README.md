@@ -255,7 +255,7 @@
 
 <div align="center">
 
-📧 [krinaldholakiya@gmail.com](mailto:krinaldholakiya@gmail.com) &nbsp;|&nbsp; 📱 +91 7861093345 &nbsp;|&nbsp; 🎈 [Streamlit](https://share.streamlit.io/user/krinaldholakiya) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/krinal-dholakiya-42920541a/)
+📧 [krinaldholakiya@gmail.com](mailto:krinaldholakiya@gmail.com) &nbsp;|&nbsp;🎈 [Streamlit](https://share.streamlit.io/user/krinaldholakiya) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/krinal-dholakiya-42920541a/)
 
 </div>
 
