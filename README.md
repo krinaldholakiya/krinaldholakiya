@@ -11,7 +11,7 @@
 <a href="#-lets-connect">Contact</a>
 </p>
 
-<img src="portrait-animated.svg" width="350" alt="Animated portrait of Krinal Dholakiya" />
+<img src="profile.png" width="350" alt="Krinal Dholakiya" />
 
 <h1>Hi, I'm Krinal Dholakiya</h1>
 <h3>AI/ML &amp; Data Science | Data Analyst</h3>
